@@ -9,3 +9,9 @@ Welcome to the ExamMate wiki!
 - [MVP Features](https://github.com/L01YaGMobileAssignment/ExamMate/wiki/MVP-Features)
 
 - [User Flows](https://github.com/L01YaGMobileAssignment/ExamMate/wiki/User-Flows)
+
+Codebase:
+
+- [Frondend repository](https://github.com/L01YaGMobileAssignment/ExamMate)
+
+- [Backend repository](https://github.com/L01YaGMobileAssignment/ExamMateBE)
