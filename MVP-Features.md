@@ -1,7 +1,9 @@
-![Impact Effort Matrix (Copy) (2)](https://github.com/user-attachments/assets/9e8eb7bd-0c82-487c-90b5-12943cd39c54)
+![Impact Effort Matrix (Copy) (3)](https://github.com/user-attachments/assets/d3064991-43e3-4a2c-8457-bbbc8e85c148)
 ## Impact–Effort Matrix for ExamMate
 
 ---
+
+
 
 ### 🟩 High Impact – Low Effort (Quick Wins)
 
