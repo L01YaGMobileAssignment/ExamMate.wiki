@@ -12,6 +12,6 @@ Welcome to the ExamMate wiki!
 
 Codebase:
 
-- [Frondend repository](https://github.com/L01YaGMobileAssignment/ExamMate)
+- [Frontend repository](https://github.com/L01YaGMobileAssignment/ExamMate)
 
 - [Backend repository](https://github.com/L01YaGMobileAssignment/ExamMateBE)
