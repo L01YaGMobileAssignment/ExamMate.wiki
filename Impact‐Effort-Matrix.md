@@ -10,7 +10,7 @@
 |----------|--------------|--------|
 | **Upload documents to personal drive storage** | Core input to establish personal data storage for retrieval of generating quizzes process | Core value and easy to develop |
 | **Save / share documents and quiz sets between users** | Retake quizzes and review with friends | Utilize local storage and portability of file documents |
-| **Test/Quiz evaluation and analytics** | Provide report and feedback after taking quiz | Show hints and cons for user study improvements |
+| **Account / Login System (Google, Apple, or Email Sign-in)** | Create an account or log in using Google, Apple, securely save their documents, quizzes, and study progress across devices. | Existing solutions available, foundation for personalization, cloud storage, and monetization — enabling premium plans and user retention |
 | **Daily reminder for reviewing lesson** | Simple reminder to get user to review lesson | Easy to implement but crucial for users to establish study routine |
 
 ---
