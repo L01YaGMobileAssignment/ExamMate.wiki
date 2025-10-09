@@ -6,3 +6,8 @@
 | **Mindgrasp.AI** | - AI-powered summarization from videos, PDFs, and lectures.<br>- Automatically generates quizzes and notes.<br>- Great for quick understanding and revision. | - Accuracy depends on AI quality.<br>- Requires premium subscription for most features.<br>- Limited sharing ability. <br>- Limited collaboration options. |
 | **Jotform** | - Powerful form builder with quiz capabilities.<br>- Supports scoring and conditional logic.<br>- Easy integration with other platforms. | - Not designed specifically for education.<br>- Less engaging for students.<br>- Limited analytics and gamification. |
 | **Revisely.com** | - Designed for assignment feedback and grading.<br>- Supports collaboration between teachers and students.<br>- Tracks progress and feedback history. | - Not focused on quiz-style learning.<br>- Interface can be complex.<br>- Limited support for gamified or AI-assisted learning. |
+
+### Oppoturnities: 
+- Target audience: students.
+- Existing functions are scattered across different platforms — there is a need for an app that combines them.
+- Limited ability for users to share study materials with each other.
