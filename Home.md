@@ -6,4 +6,6 @@ Welcome to the ExamMate wiki!
 
 - [Business Canvas](https://github.com/L01YaGMobileAssignment/ExamMate/wiki/Business-Canvas)
 
-- [Impact‐Effort Matrix](https://github.com/L01YaGMobileAssignment/ExamMate/wiki/Impact%E2%80%90Effort-Matrix)
+- [MVP Features](https://github.com/L01YaGMobileAssignment/ExamMate/wiki/MVP-Features)
+
+- [User Flows](https://github.com/L01YaGMobileAssignment/ExamMate/wiki/User-Flows)
