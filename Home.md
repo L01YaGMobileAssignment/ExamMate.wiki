@@ -10,6 +10,9 @@ Welcome to the ExamMate wiki!
 
 - [User Flows](https://github.com/L01YaGMobileAssignment/ExamMate/wiki/User-Flows)
 
+Design:
+- [v0.1 Design](https://github.com/L01YaGMobileAssignment/ExamMate/wiki/Design)
+
 Codebase:
 
 - [Frontend repository](https://github.com/L01YaGMobileAssignment/ExamMate)
